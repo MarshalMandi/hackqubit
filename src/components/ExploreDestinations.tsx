@@ -1,4 +1,4 @@
-import { destinations } from "@/constants/Destinations"
+import { destinations } from "@/constants/Tourists"
 import DestinationCard from "./DestinationCard"
 
 const ExploreDestinations = () => {
@@ -6,7 +6,7 @@ const ExploreDestinations = () => {
         <section className="w-full px-16 py-8 flex flex-col gap-4">
             <div className="text-4xl font-poppins font-extrabold text-green-700">Explore Destinations</div>
             <div className="grid grid-cols-3 gap-8">
-                {destinations.map((d, index) => (
+                {destinations.slice(0,6).map((d, index) => (
                     <DestinationCard key={index} {...d} />
                 ))}
             </div>

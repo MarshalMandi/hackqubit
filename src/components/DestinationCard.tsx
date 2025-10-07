@@ -2,8 +2,8 @@ import Image from "next/image"
 import { Button } from "./ui/button"
 import Link from "next/link"
 
-const DestinationCard = ({ destinationName, destinationType, destinationDesc }: {
-    destinationName: string, destinationType: string, destinationDesc: string
+const DestinationCard = ({ destinationName, destinationDistrict, destinationDesc }: {
+    destinationName: string, destinationDistrict: string, destinationDesc: string
 }) => {
     return (
         <div className="w-full bg-gray-200 border-1 border-gray-600 rounded-xl">
@@ -12,7 +12,7 @@ const DestinationCard = ({ destinationName, destinationType, destinationDesc }: 
             </div>
             <div className="w-full flex flex-col gap-2 p-4">
                 <div className="text-2xl font-semibold">{destinationName}</div>
-                <div className="text-gray-600">{destinationType}</div>
+                <div className="text-gray-600">{destinationDistrict}</div>
                 <div>{destinationDesc}</div>
             </div>
             <div className="w-full flex flex-row justify-between px-4 pb-4">
@@ -21,7 +21,7 @@ const DestinationCard = ({ destinationName, destinationType, destinationDesc }: 
                         View Details
                     </Link>
                 </Button>
-                <Button variant={"outline"} className="dark">+</Button>
+                {/* <Button variant={"outline"} className="dark">+</Button> */}
             </div>
         </div>
     )

@@ -44,7 +44,7 @@ const Navbar = () => {
                         </div>
                     </Link>
                     <span className="text-green-700 text-3xl font-extrabold font-poppins max-sm:text-xl">
-                        Explore Jharkhand
+                        FinTrack
                     </span>
                 </div>
                 <div className="flex items-center flex-row gap-4 max-sm:hidden">
@@ -69,7 +69,7 @@ const Navbar = () => {
                     )}
                 </div>
             </nav>
-            {user ? <div className="w-full flex items-center justify-center">Hello {user.email}</div> : <div className="w-full flex items-center justify-center">the user does not exist</div>}
+            {user ? <div className="w-full flex items-center justify-center">Hello {user.email} <br /> {JSON.stringify(user)}</div> : <div className="w-full flex items-center justify-center">the user does not exist</div>}
         </>
     )
 }

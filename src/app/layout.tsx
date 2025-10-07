@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "JHTourism",
-  description: "Explore Jharkhand",
+  title: "Fintrack",
+  description: "digital payments",
 };
 
 export default function RootLayout({
